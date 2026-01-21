@@ -15,6 +15,9 @@ public class PC1MDGM {
      */
     public static void main(String[] args) {
         System.out.println("Hola mundo en Java");
+        System.out.println("Quinto ");
+        System.out.println("Computacion");
+       
     }
     
 }
